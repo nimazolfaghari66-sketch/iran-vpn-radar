@@ -181,8 +181,10 @@ trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.238.104.154:443?security=tls&sni=f
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d3.catcat321.com:20077?type=raw&security=tls&sni=hk.catxstar.com&alpn=http/1.1&fp=chrome&headertype=none#v2go%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20HK%20%7C%20TROJAN%20%7C%20310
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.225:443?sni=cdn.indyourperfectremotetechjobfromthecomfortofhome.com#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20trojan-%20%231
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d3.catcat321.com:20077?sni=hk.catxstar.com#HK 🇭🇰 | @Raydikalx | 9EA2CB
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?sni=t21.emnode.top#DE 🇩🇪 | @Raydikalx | 7E64E9
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.114.114:443?allowInsecure=1&sni=66.163.114.114&type=tcp#US
 trojan://d9064589-74af-432a-9390-5d8a9da281bf@157.254.38.210:20123?sni=hk.catxstar.com&allowInsecure=0#US
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?sni=t29.emnode.top#DE 🇩🇪 | @Raydikalx | 4B47A5
 trojan://d9064589-74af-432a-9390-5d8a9da281bf@sclass-00.catcat321.com:20123?security=tls&sni=hk.catxstar.com#%F0%9F%87%AD%F0%9F%87%B0HK-16.162.92.136-0498
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-01.catcat321.com:20103?sni=hk.catxstar.com&type=tcp#US
 trojan://1c8c770339adb746416981873a96c423@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn#CN 🇨🇳 | @Raydikalx | 901B86
@@ -274,6 +276,7 @@ trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?security=tls&i
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?sni=t07.emfast.top&type=raw#US
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756#US 🇺🇸 | @Raydikalx | C382ED
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@leviko-ca4436.shopingggg.ir:443?sni=blog.connectingpeoplewithgreatjobs.com#CA 🇨🇦 | @Raydikalx | 2F0670
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#@fastkanfig
 trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?type=tcp#JP
 trojan://h8dhLh-35rDZgGLgWpDQsZXQ1FUR0vHR@151.115.101.137:443?type=tcp&security=tls&sni=static.24ip.me#🇵🇱240153
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&sni=fr.pipewer.com&alpn=http/1.1&type=tcp&headerType=none#🇺🇸
@@ -285,15 +288,27 @@ trojan://2t19P7BWJYGjA-e6JWJre37YC4REvxuS@151.115.101.137:443?sni=static.24ip.me
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@leviko-de5569.shopingggg.ir:443?security=tls&sni=courses.iloverussia2026.com&type=tcp#DE
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@leviko-de5955.shopingggg.ir:443?security=tls&sni=courses.iloverussia2026.com&type=tcp#DE
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@leviko-de5094.shopingggg.ir:443?sni=courses.iloverussia2026.com#DE 🇩🇪 | @Raydikalx | C8D9E3
+trojan://UX82473651@logical-kodiak.otter826.click:443?mux=1&allowInsecure=1&sni=logical-kodiak.otter826.click#🇯🇵242843
+trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#JP
 trojan://pHLdtRnEC5stYZvt9GqMyMYx215AskPW@sw100.marshonet.store:8228/?type=grpc&serviceName=trgrpc&security=tls&sni=sw100.marshonet.store&alpn=h2&fp=random#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20TROJAN-XX
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@leviko-es7501.shopingggg.ir:443?security=tls&insecure=0&host=%2&headerType=none&type=tcp&allowInsecure=0&sni=api.discovergreatjobsandadvanceyourcareer.com
+trojan://UX82473651@logical-kodiak.otter826.click:443?type=tcp#JP
 trojan://2229a0db-0fc1-4523-bc85-94c1c8dd3b83@218.102.165.5:27969?allowInsecure=1&sni=hk02-z.ylxblkyndjj.sbs&type=tcp#HK
 trojan://B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2,http/1.1&fp=chrome#🇵🇱240306
 trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=www.googleapis.cn&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%40WhiteDNS%20%7C%20SG124%7C2.6MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-SG
 trojan://FkQH0Q5EFneySv20Qj3yoArD2GSb2XZF@leviko-se6097.shopingggg.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=connect-se.mimowhat.online
+trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#🇦🇺242838
+trojan://UX82473651@glad-mallard.otter826.click:443?mux=1&allowInsecure=1&sni=glad-mallard.otter826.click#🇦🇺242839
+trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#🇦🇺242840
 trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=www.go%E2%80%A6&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%40WhiteDNS%20%7C%20SG128%7C2.0MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-SG
+trojan://UX82473651@inviting-serval.otter826.click:443?type=tcp#AU
+trojan://UX82473651@87.121.33.113:443?sni=glad-mallard.otter826.click&type=tcp#AU
+trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp#AU
 trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=m.youtube.com&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%40WhiteDNS%20%7C%20SG125%7C2.5MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-SG
+trojan://UX82473651@glad-mallard.otter826.click:443?type=tcp#AU
+trojan://UX82473651@liked-doe.otter826.click:443?type=tcp#AU
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@leviko-cl7123.shopingggg.ir:443?security=tls&headerType=none&type=tcp&sni=advanceyouremploymentskillsandcareerdevelopmenthub.com#@VPsave
+trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&type=tcp#AU
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@leviko-cl0640.shopingggg.ir:443?security=tls&sni=advanceyouremploymentskillsandcareerdevelopmenthub.com&type=tcp#CL
 trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#v2go%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20HK%20%7C%20TROJAN%20%7C%20466
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@leviko-cl8093.shopingggg.ir:443?security=tls&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=advanceyouremploymentskillsandcareerdevelopmenthub.com#@VPsave
@@ -323,10 +338,9 @@ trojan://463f7453753f4d47@ikr200.zxom.eu.org:20045#KR 🇰🇷 | @Raydikalx | 32
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27110?allowInsecure=1&sni=www.biliimg.com#🇭🇰[openproxylist.com]
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27150?allowInsecure=1&sni=www.biliimg.com#🇹🇼[openproxylist.com]
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27160?allowInsecure=1&sni=www.biliimg.com#🇯🇵[openproxylist.com]
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?sni=t21.emnode.top#DE 🇩🇪 | @Raydikalx | 7E64E9
 trojan://5GLNLmNZFM@159.194.246.98:2097?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#RU
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?allowInsecure=1&sni=hk.catxstar.com&type=tcp#SG
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@ddrr2.tube-cat.com:25476?allowInsecure=1&sni=r.KR3.cat.bilibili.com#🇯🇵JP-🚀@VPNine1
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?sni=t29.emnode.top#DE 🇩🇪 | @Raydikalx | 4B47A5
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27190?allowInsecure=1&sni=www.biliimg.com#🇰🇷[openproxylist.com]
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27300?allowInsecure=1&sni=www.biliimg.com#🇨🇦[openproxylist.com]
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@leviko-sg7036.shopingggg.ir:20003?security=tls&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=hk.catxstar.com#ᴛᴇʟᴇɢʀᴀᴍ

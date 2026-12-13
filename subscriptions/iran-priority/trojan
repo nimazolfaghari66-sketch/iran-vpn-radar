@@ -132,8 +132,10 @@ trojan://1c8c770339adb746416981873a96c423@ja304.magiclampcloud.cn:59443?allowIns
 trojan://d9c8aa383174c25132e0df201ffab4e3@tyy129.magiclampcloud.com:59443?allowInsecure=0&type=tcp&sni=tyy129.magiclampcloud.com#CN
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d3.catcat321.com:20077?type=raw&security=tls&sni=hk.catxstar.com&alpn=http/1.1&fp=chrome&headertype=none#v2go%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20HK%20%7C%20TROJAN%20%7C%20310
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d3.catcat321.com:20077?sni=hk.catxstar.com#HK 🇭🇰 | @Raydikalx | 9EA2CB
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?sni=t21.emnode.top#DE 🇩🇪 | @Raydikalx | 7E64E9
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.114.114:443?allowInsecure=1&sni=66.163.114.114&type=tcp#US
 trojan://d9064589-74af-432a-9390-5d8a9da281bf@157.254.38.210:20123?sni=hk.catxstar.com&allowInsecure=0#US
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?sni=t29.emnode.top#DE 🇩🇪 | @Raydikalx | 4B47A5
 trojan://d9064589-74af-432a-9390-5d8a9da281bf@sclass-00.catcat321.com:20123?security=tls&sni=hk.catxstar.com#%F0%9F%87%AD%F0%9F%87%B0HK-16.162.92.136-0498
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-01.catcat321.com:20103?sni=hk.catxstar.com&type=tcp#US
 trojan://1c8c770339adb746416981873a96c423@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn#CN 🇨🇳 | @Raydikalx | 901B86
