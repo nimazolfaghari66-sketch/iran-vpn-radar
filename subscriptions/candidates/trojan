@@ -55,12 +55,16 @@ trojan://123456@us.ctt25.uk:443?sni=us.ctt25.uk#US 🇺🇸 | @Raydikalx | 538B0
 trojan://dba20dcb635e430fa4d3bfc303a149d2@blog.findlocaljobnetworkandbuildcommunityconnections.com:443?security=tls&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=blog.findlocaljobnetworkandbuildcommunityconnections.com#@fastkanfig
 trojan://5t6i121em5lkmsmk@mx001.zestapp778.com:15083?type=tcp#MX
 trojan://5t6i121em5lkmsmk@149.104.87.125:15083?sni=mx001.zestapp778.com#MX 🇲🇽 | @Raydikalx | 285F2D
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?sni=t07.emfast.top#US 🇺🇸 | @Raydikalx | 64F3D7
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?sni=t06.emfast.top#US 🇺🇸 | @Raydikalx | 079F9D
 trojan://f0eb8c92ce8946aaba856569cff1a16b@resources.findlocaljobnetworkandbuildcommunityconnections.com:443?security=tls&sni=resources.findlocaljobnetworkandbuildcommunityconnections.com#%F0%9F%87%BA%F0%9F%87%B8US-216.106.186.33-0135
 trojan://242a3d8eee5e4ed1a6bfa4141d549a25@www.findlocaljobnetworkandbuildcommunityconnections.com:443?sni=www.findlocaljobnetworkandbuildcommunityconnections.com&type=tcp#US
 trojan://242a3d8eee5e4ed1a6bfa4141d549a25@www.findlocaljobnetworkandbuildcommunityconnections.com:443?allowInsecure=1&type=tcp#US
 trojan://5t6i121em5lkmsmk@us001.zestapp778.com:57277?security=tls&sni=us001.zestapp778.com&fp=chrome&type=tcp&headerType=none#Channel
 trojan://f0eb8c92ce8946aaba856569cff1a16b@resources.findlocaljobnetworkandbuildcommunityconnections.com:443?type=tcp#US
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?sni=t07.emfast.top#US 🇺🇸 | @Raydikalx | 593AEA
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t06.emfast.top#MTMVPN-56
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756#US 🇺🇸 | @Raydikalx | C382ED
 trojan://2825c5db-45a2-4ee1-a6d7-122ab188e6f8@84.32.185.8:20455?sni=w-mebel.pro&type=grpc&serviceName=vpn-status&mode=gun&alpn=h2&fp=firefox#NL
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.218:443?security=tls&sni=learn.discoverfreshgraduatejobsstartyourprofessionaljourney.com#%F0%9F%87%BA%F0%9F%87%B8US-169.197.140.218-0081
 trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=www.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#JP
@@ -265,16 +269,13 @@ trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?allowInsecure=1&
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?sni=t07.emfast.top&type=raw#US
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?sni=t06.emfast.top&type=raw#trojan-2108264131
 trojan://a75243d0f5c2e31bd6c8c118b4f6442f81ad@176.122.173.224:443?allowInsecure=1&sni=176.122.173.224&type=tcp#US
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92#US 🇺🇸 | @Raydikalx | FFDA26
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?allowInsecure=1&type=tcp#US
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?sni=t06.emfast.top&type=raw#trojan-2108264132
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?sni=t07.emfast.top#US 🇺🇸 | @Raydikalx | 64F3D7
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?sni=t06.emfast.top#US 🇺🇸 | @Raydikalx | 079F9D
 trojan://1faf4714-e935-4277-911e-89cae6786f63@31.57.47.120:24421?sni=v1us9.stablenode.cloud&type=tcp#US
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.156.159:443?security=tls&sni=resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com#v2go%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20TROJAN%20%7C%20429
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp#US
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t06.emfast.top#MTMVPN-56
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?sni=t07.emfast.top&type=raw#US
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756#US 🇺🇸 | @Raydikalx | C382ED
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@leviko-ca4436.shopingggg.ir:443?sni=blog.connectingpeoplewithgreatjobs.com#CA 🇨🇦 | @Raydikalx | 2F0670
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#@fastkanfig
 trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?type=tcp#JP
@@ -329,6 +330,8 @@ trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.208:443?security=tls&sni=b
 trojan://5GLNLmNZFM@159.194.246.98:2053#RU 🇷🇺 | @Raydikalx | 421237
 trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=free.free-host.store&type=tcp&fp=chrome#SG
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27312?allowInsecure=1&sni=www.biliimg.com#🇲🇾[openproxylist.com]
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&fp=chrome&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf#v2go%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20TROJAN%20%7C%20190
+trojan://06cf12a7fab279375e55e2f0cfdef381@ja304.magiclampcloud.cn:59443?allowInsecure=1#v2go%20%7C%20%F0%9F%87%A8%F0%9F%87%B3%20CN%20%7C%20TROJAN%20%7C%20550
 trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?allowInsecure=1&type=tcp#SG
 trojan://7b3109586b86483e3cfbe7acf298df37@v.bitfabric.cam:2083?security=tls&sni=v.bitfabric.cam&alpn=h2,http/1.1&type=tcp&headerType=none#🇸🇪
 trojan://463f7453753f4d47@ikr200.zxom.eu.org:20045?sni=ikr200.zxom.eu.org#KR 🇰🇷 | @Raydikalx | 32554C
@@ -350,6 +353,7 @@ trojan://7791bb300c8e7840b29e95b062148425@154.23.160.126:8444?allowInsecure=1&fp
 trojan://rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n@nl42.x8lab.org:9443?sni=patch.8ipgames.net#NL 🇳🇱 | @Raydikalx | AB388E
 trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?sni=v.bitfabric.cam&type=tcp&alpn=h2%2Chttp%2F1.1&fp=firefox#SE
 trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?sni=v2.bitfabric.cam&type=tcp&alpn=h2%2Chttp%2F1.1&fp=firefox#SE
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?security=tls&amp;insecure=0&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;allowInsecure=0&amp;sni=t21.emnode.top#🔥Join+Telegram:@Farah_VPN🟣
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@23.227.38.99:443?security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&path=/images&Host=uuu-2-8uuu.ccc3cosmo.top#%F0%9F%8F%81RELAY-23.227.38.99-0605
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@3456f1.cloudflare.182682.xyz:443?security=tls&sni=44-ml-2.ccc4vortex.top&type=ws&path=/images&Host=44-ml-2.ccc4vortex.top#%F0%9F%8F%81RELAY-104.18.40.36-0610
 trojan://5GLNLmNZFM@159.194.246.98:2053?security=tls&sni=159.194.246.98#%F0%9F%87%B7%F0%9F%87%BARU-159.194.246.98-0563
