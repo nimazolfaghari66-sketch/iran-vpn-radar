@@ -114,6 +114,7 @@ trojan://57beeeb0-03fc-4fc9-94da-7604488a7134@77.93.89.2:443?allowInsecure=1&sni
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.208:443?security=tls&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&sni=resources.yourultimateprofessionalcareerhub.com#✰𝗝𝗼𝗶𝗻
 trojan://838636c8-18b0-4324-b747-99ef748181c5@38.175.223.122:49213?insecure=1&security=tls&sni=www.itunes.com&type=tcp#US
 trojan://2229a0db-0fc1-4523-bc85-94c1c8dd3b83@218.102.165.5:27969?allowInsecure=1&sni=hk02-z.ylxblkyndjj.sbs&type=tcp#HK
+trojan://B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2,http/1.1&fp=chrome#🇵🇱240306
 trojan://5t6i121em5lkmsmk@au001.zestapp778.com:54374?type=tcp&security=tls&fp=chrome&sni=au001.zestapp778.com#AU
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.19:443?security=tls&headerType=none&type=tcp&sni=www.yourultimateprofessionalcareerhub.com#@v2ray_phoenix
 trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=m.youtube.com&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%40WhiteDNS%20%7C%20SG125%7C2.5MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-SG
@@ -313,7 +314,6 @@ trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tc
 trojan://pHLdtRnEC5stYZvt9GqMyMYx215AskPW@sw100.marshonet.store:8228/?type=grpc&serviceName=trgrpc&security=tls&sni=sw100.marshonet.store&alpn=h2&fp=random#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20TROJAN-XX
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@leviko-es7501.shopingggg.ir:443?security=tls&insecure=0&host=%2&headerType=none&type=tcp&allowInsecure=0&sni=api.discovergreatjobsandadvanceyourcareer.com
 trojan://UX82473651@logical-kodiak.otter826.click:443?type=tcp#JP
-trojan://B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2,http/1.1&fp=chrome#🇵🇱240306
 trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=www.googleapis.cn&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%40WhiteDNS%20%7C%20SG124%7C2.6MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-SG
 trojan://FkQH0Q5EFneySv20Qj3yoArD2GSb2XZF@leviko-se6097.shopingggg.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=connect-se.mimowhat.online
 trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#🇦🇺242838
@@ -357,6 +357,7 @@ trojan://7e70223b-f331-41d5-9313-02b8d2df2885@krhtybay.catcat321.com:20061?sni=h
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27100?allowInsecure=1&sni=www.biliimg.com#🇭🇰[openproxylist.com]
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27305?allowInsecure=1&sni=www.biliimg.com#🇵🇭[openproxylist.com]
 trojan://463f7453753f4d47@ikr200.zxom.eu.org:20045#KR 🇰🇷 | @Raydikalx | 32554C
+trojan://1a4dbf8b75346468b85c8d7f70c0cc75@ja304.magiclampcloud.cn:59443?type=tcp#v2go%20%7C%20%F0%9F%87%A8%F0%9F%87%B3%20CN%20%7C%20TROJAN%20%7C%201160
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27110?allowInsecure=1&sni=www.biliimg.com#🇭🇰[openproxylist.com]
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27150?allowInsecure=1&sni=www.biliimg.com#🇹🇼[openproxylist.com]
 trojan://ad2ac27a9fa52023755a961d77632f23@tyy129.magiclampcloud.com:59443?type=tcp#@V2rayNPVTConfig
