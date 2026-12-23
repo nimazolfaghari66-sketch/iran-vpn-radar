@@ -45,6 +45,7 @@ trojan://5t6i121em5lkmsmk@us001.zestapp778.com:57277?security=tls&sni=us001.zest
 trojan://1faf4714-e935-4277-911e-89cae6786f63@31.57.47.120:24421?sni=v1us9.stablenode.cloud&type=tcp#US
 trojan://f0eb8c92ce8946aaba856569cff1a16b@resources.findlocaljobnetworkandbuildcommunityconnections.com:443?type=tcp#US
 trojan://2825c5db-45a2-4ee1-a6d7-122ab188e6f8@84.32.185.8:20455?sni=w-mebel.pro&type=grpc&serviceName=vpn-status&mode=gun&alpn=h2&fp=firefox#NL
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#@fastkanfig
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.218:443?security=tls&sni=learn.discoverfreshgraduatejobsstartyourprofessionaljourney.com#%F0%9F%87%BA%F0%9F%87%B8US-169.197.140.218-0081
 trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=www.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#JP
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@64.176.7.205:443?security=tls&sni=advanceyouremploymentskillsandcareerdevelopmenthub.com#%F0%9F%87%A8%F0%9F%87%B1CL-64.176.7.205-0215
@@ -74,6 +75,7 @@ trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=tx-hy2&allowInse
 trojan://838636c8-18b0-4324-b747-99ef748181c5@38.175.223.122:49213?insecure=1&security=tls&sni=www.itunes.com&type=tcp#US
 trojan://B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2,http/1.1&fp=chrome#🇵🇱240306
 trojan://5t6i121em5lkmsmk@au001.zestapp778.com:54374?type=tcp&security=tls&fp=chrome&sni=au001.zestapp778.com#AU
+trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#🇦🇺242838
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.19:443?security=tls&headerType=none&type=tcp&sni=www.yourultimateprofessionalcareerhub.com#@v2ray_phoenix
 trojan://p5jTPcffLgi4gaNOJd2KUTb9YEPBBD5B@154.90.62.70:56127?allowInsecure=1&insecure=1&type=tcp&security=tls#KR
 trojan://57beeeb0-03fc-4fc9-94da-7604488a7134@43.255.157.222:443?security=tls&sni=xvxn1hkzf.mateflora.com#HK
