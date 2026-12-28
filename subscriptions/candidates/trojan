@@ -360,6 +360,7 @@ trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@3.38.185.207:443?sni=3.38.185.207#
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@krhtybay.catcat321.com:20061?type=raw&security=tls&sni=hk.catxstar.com&alpn=http/1.1&fp=chrome&headertype=none#[20533]
 trojan://607b0b8b84b34c30d28be76fd6be439d@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com#CN 🇨🇳 | @Raydikalx | 3BC9B4
 trojan://607b0b8b84b34c30d28be76fd6be439d@tyy129.magiclampcloud.com:59443?type=tcp#🇨🇳249761
+trojan://SvCfTrojanbcdd0a945ddc@172.64.80.1:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#US
 trojan://367473e73056a0192925e43298b88201@tyy129.magiclampcloud.com:59443?type=tcp#CN
 trojan://23516889fd0914ecce15d80d60365c09@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#🇨🇳247190
 trojan://35d0b407d742f02e3aceaa9c28f60e15@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#🇨🇳247186
