@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:44:14Z",
+  "generated_at": "2026-12-30T19:08:42Z",
   "repository": "nimazolfaghari66-sketch/iran-vpn-radar",
   "protocols": [
     "vless",
@@ -13,7 +13,7 @@
   ],
   "sources_total": 845,
   "configs": {
-    "total": 123799,
+    "total": 124160,
     "working": 0,
     "degraded": 0,
     "pending_iran_test": 60,
@@ -23,19 +23,19 @@
         "publishable": 0
       },
       "vmess": {
-        "total": 12129,
+        "total": 12149,
         "publishable": 0
       },
       "trojan": {
-        "total": 7626,
+        "total": 7629,
         "publishable": 0
       },
       "vless": {
-        "total": 80040,
+        "total": 80374,
         "publishable": 0
       },
       "shadowsocks": {
-        "total": 19751,
+        "total": 19755,
         "publishable": 0
       },
       "hysteria2": {
@@ -54,38 +54,38 @@
   },
   "candidates": {
     "available": true,
-    "total": 13323,
-    "iran_reachable": 5136,
+    "total": 13349,
+    "iran_reachable": 5176,
     "by_protocol": {
       "http": 23,
-      "vmess": 1979,
-      "shadowsocks": 6108,
-      "vless": 4635,
-      "trojan": 423,
+      "vmess": 1980,
+      "shadowsocks": 6112,
+      "vless": 4655,
+      "trojan": 424,
       "socks": 27,
       "hysteria2": 128
     },
-    "priority": 2862,
+    "priority": 2866,
     "priority_by_protocol": {
-      "vmess": 304,
-      "vless": 1521,
+      "vmess": 307,
+      "vless": 1522,
       "shadowsocks": 782,
       "trojan": 234,
       "socks": 10,
       "http": 11
     },
     "evidence": {
-      "GLOBAL_TUNNEL_TESTED": 10461,
+      "GLOBAL_TUNNEL_TESTED": 10483,
       "IRAN_NETWORK_REACHABLE": 5,
-      "IRAN_PRIORITY_CANDIDATE": 2862,
+      "IRAN_PRIORITY_CANDIDATE": 2866,
       "IRAN_FULL_TUNNEL_VERIFIED": 0
     },
     "target_per_protocol": 100,
     "healthy_by_protocol": {
-      "vless": 4635,
-      "vmess": 1979,
-      "trojan": 423,
-      "shadowsocks": 6108,
+      "vless": 4655,
+      "vmess": 1980,
+      "trojan": 424,
+      "shadowsocks": 6112,
       "hysteria2": 128,
       "tuic": 0,
       "socks": 27,
@@ -94,34 +94,34 @@
     "dashboard": [
       {
         "protocol": "vless",
-        "discovered": 80040,
-        "tested": 76935,
-        "successful": 4635,
-        "healthy": 4635,
+        "discovered": 80374,
+        "tested": 77708,
+        "successful": 4655,
+        "healthy": 4655,
         "target": 100,
         "shortage": 0,
-        "iran_priority": 1521,
+        "iran_priority": 1522,
         "subscription": "subscriptions/candidates/vless",
         "iran_priority_subscription": "subscriptions/iran-priority/vless"
       },
       {
         "protocol": "vmess",
-        "discovered": 12129,
-        "tested": 12126,
-        "successful": 1979,
-        "healthy": 1979,
+        "discovered": 12149,
+        "tested": 12146,
+        "successful": 1980,
+        "healthy": 1980,
         "target": 100,
         "shortage": 0,
-        "iran_priority": 304,
+        "iran_priority": 307,
         "subscription": "subscriptions/candidates/vmess",
         "iran_priority_subscription": "subscriptions/iran-priority/vmess"
       },
       {
         "protocol": "trojan",
-        "discovered": 7626,
-        "tested": 7615,
-        "successful": 423,
-        "healthy": 423,
+        "discovered": 7629,
+        "tested": 7618,
+        "successful": 424,
+        "healthy": 424,
         "target": 100,
         "shortage": 0,
         "iran_priority": 234,
@@ -130,10 +130,10 @@
       },
       {
         "protocol": "shadowsocks",
-        "discovered": 19751,
-        "tested": 18402,
-        "successful": 6108,
-        "healthy": 6108,
+        "discovered": 19755,
+        "tested": 18406,
+        "successful": 6112,
+        "healthy": 6112,
         "target": 100,
         "shortage": 0,
         "iran_priority": 782,
@@ -190,40 +190,40 @@
       }
     ],
     "healthy": {
-      "vless": 4635,
-      "vmess": 1979,
-      "trojan": 423,
-      "shadowsocks": 6108,
+      "vless": 4655,
+      "vmess": 1980,
+      "trojan": 424,
+      "shadowsocks": 6112,
       "hysteria2": 128,
       "tuic": 0,
       "socks": 27,
       "http": 23
     },
     "discovered_by_protocol": {
-      "vless": 80040,
-      "vmess": 12129,
-      "trojan": 7626,
-      "shadowsocks": 19751,
+      "vless": 80374,
+      "vmess": 12149,
+      "trojan": 7629,
+      "shadowsocks": 19755,
       "hysteria2": 3021,
       "tuic": 16,
       "socks": 87,
       "http": 1129
     },
     "tested_by_protocol": {
-      "vless": 76935,
-      "vmess": 12126,
-      "trojan": 7615,
-      "shadowsocks": 18402,
+      "vless": 77708,
+      "vmess": 12146,
+      "trojan": 7618,
+      "shadowsocks": 18406,
       "hysteria2": 3013,
       "tuic": 16,
       "socks": 87,
       "http": 1006
     },
     "successful_by_protocol": {
-      "vless": 4635,
-      "vmess": 1979,
-      "trojan": 423,
-      "shadowsocks": 6108,
+      "vless": 4655,
+      "vmess": 1980,
+      "trojan": 424,
+      "shadowsocks": 6112,
       "hysteria2": 128,
       "tuic": 0,
       "socks": 27,
@@ -240,8 +240,8 @@
       "http": 77
     },
     "priority_by_protocol_map": {
-      "vless": 1521,
-      "vmess": 304,
+      "vless": 1522,
+      "vmess": 307,
       "trojan": 234,
       "shadowsocks": 782,
       "hysteria2": 0,
@@ -263,53 +263,53 @@
   },
   "last_publish_ok": true,
   "cycle": {
-    "configs_added": 381,
+    "configs_added": 361,
     "configs_removed": 0
   },
   "checkhost": {
     "available": true,
     "configs_tested": 12,
     "by_summary": {
-      "IRAN_TCP_REACHABLE": 5,
+      "IRAN_TCP_REACHABLE": 4,
       "IRAN_UNREACHABLE": 6,
-      "IRAN_DNS_OK": 1
+      "IRAN_DNS_OK": 2
     },
     "by_city": {
       "Isfahan": {
-        "reachable": 5,
-        "unreachable": 7
+        "reachable": 4,
+        "unreachable": 4
       },
       "Qom": {
-        "reachable": 4,
-        "unreachable": 8
+        "reachable": 6,
+        "unreachable": 2
       },
       "Shiraz": {
-        "reachable": 5,
-        "unreachable": 7
+        "reachable": 4,
+        "unreachable": 4
       },
       "Tehran": {
-        "reachable": 5,
-        "unreachable": 7
+        "reachable": 4,
+        "unreachable": 4
       }
     },
     "note": "Iranian Check-Host nodes measure reachability from Iran only. These results are diagnostic and never used to publish a configuration."
   },
   "globalping": {
     "available": true,
-    "probes": 17,
-    "configs_tested": 5822,
-    "tls_verified": 1201,
+    "probes": 16,
+    "configs_tested": 5862,
+    "tls_verified": 1205,
     "by_summary": {
-      "IRAN_HTTP_REACHABLE": 1050,
+      "IRAN_HTTP_REACHABLE": 1051,
       "IRAN_UNREACHABLE": 607,
-      "IRAN_DNS_OK": 2286,
+      "IRAN_DNS_OK": 2322,
       "IRAN_ICMP_REACHABLE": 62,
       "IRAN_TCP_REACHABLE": 1655,
-      "IRAN_TLS_OK": 162
+      "IRAN_TLS_OK": 165
     },
     "by_city": {
       "Tehran": {
-        "reachable": 5199,
+        "reachable": 5239,
         "unreachable": 538
       },
       "Tabriz": {
