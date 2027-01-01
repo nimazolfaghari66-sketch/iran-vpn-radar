@@ -38,6 +38,7 @@ hy2://9ee33b58-056f-403a-bca7-4949d8fd0e36@177.3.209.250:443?insecure=1&sni=buke
 hy2://7e68e32f-8015-4f37-9082-70e8b0b58043@3.38.152.104:443?insecure=1&sni=www.bing.com#KR
 hy2://d89d0a2c-f952-0001-ab43-c2d01a858d01@176.114.83.153:443?insecure=1&sni=lazpynmupcjfvkguwy.fcloudservices.site#RU
 hy2://d3895603-3164-4003-b85c-70f171ab30b5@62.212.79.76:443?sni=62-212-79-76.sslip.io#NL
+hysteria2://8e45bf00-1479-42fc-93b4-2afea7940557@62.182.192.247:443?sni=se.sk33t.lol&path=%2f#🇸🇪
 hy2://8045f409-8bee-4719-9ca0-724d851628a3@187.54.4.240:443?sni=bg-hy2.static-s3.org#BG
 hysteria2://0c89122e-8757-4e76-bae2-c3b47d581b53@187.54.13.69:8443?sni=se02.static-s3.org#SE
 hy2://6345ee32-7b62-4584-902d-07cfe588a02e@213.165.32.210:8443/?insecure=1&sni=se-213-165-32-210.sslip.io#🇸🇪29@exclavevpn
@@ -74,9 +75,11 @@ hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se.alderfield.apruxdomain.xyz:4
 hysteria2://LYJ3SvPxkqdHy1HvgeJcPfFU@kd1.kr.fastline0927.com:443#KR 🇰🇷 | @Raydikalx | B68187
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443#🚹66@oneclickvpnkeys
 hy2://486b453a-f004-0001-ad06-c6ef870ba8a8@176.114.83.153:443?insecure=1&sni=lazpynmupcjfvkguwy.fcloudservices.site#RU
+hysteria2://8e45bf00-1479-42fc-93b4-2afea7940557@45.198.0.147:443?sni=pl.sk33t.lol&path=%2f#🇵🇱
 hy2://FuxeHy2_2026Pass@oracle.fuxe-source.top:443?sni=oracle.fuxe-source.top#JP
 hysteria2://b1490307-d693-4392-8f32-a3f7cc139202@ruleguard.cleanfoodshop.org:443?alpn=h3&sni=ruleguard.cleanfoodshop.org#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20HYSTERIA2-XX
 hysteria2://26a4d668-904e-4fe9-874c-66860c593549@pl-reserv.alderfield.apruxdomain.xyz:443#🇵🇱PL_3|3.7MB/s
+hysteria2://8e45bf00-1479-42fc-93b4-2afea7940557@95.85.251.241:443?sni=fi.sk33t.lol&alpn=h3&path=%2f#🇫🇮
 hy2://YlijfGmWucFyK7CWFSvhzNw9@103.246.219.152:443?sni=sky1.tw.fastline0927.com#TW
 hysteria2://307ee0e53ea04dfd86a7f2f9fcd53844@s5.libertyrunet.store:443#RS 🇷🇸 | @Raydikalx | C3F0C6
 hy2://a4b069f8-c87a-424a-a196-46743963f06c@big2.cf-data-sync.ru:443?insecure=1&sni=big2.cf-data-sync.ru#NL
